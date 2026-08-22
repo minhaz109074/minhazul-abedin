@@ -46,6 +46,7 @@ cv:
           Designed and maintained enterprise-grade backend systems using ASP.NET Core for healthcare, e-commerce, AI, government, and social media platforms.
         highlights:
           - Led the integration of LLM-based automation into a budget forecasting platform, cutting manual data preparation time by over 90%.
+          - Built a reels-like feature for a social media platform, including trans-coding for adaptive streaming, LLM-based video understanding using frame snapshots and extracted audio, and a recommendation engine powered by vector similarity search.
           - Designed and developed modular monolithic and microservice-based applications with a focus on scalability, maintainability, and clean software design.
           - Integrated AI-assisted tooling (code review, ticket resolution, database design) into the development workflow, reducing engineering overhead by 2-4 hours daily.
           - Investigated and resolved critical production issues through root cause analysis and debugging in distributed systems.
