@@ -121,23 +121,27 @@ I am open to collaborating and discussing any exciting research that can help so
 <div class="slideshow-container">
   
   <div class="mySlides" style="display: block;">
-    <img src="{{ '/assets/img/achievements/01.jpg' | relative_url }}" alt="AIT Agile Transformation Workshop">
+    <img src="{{ '/assets/img/achievements/01.jpg' | relative_url }}" alt="Best Project Award">
   </div>
 
   <div class="mySlides">
-    <img src="{{ '/assets/img/achievements/02.jpg' | relative_url }}" alt="Best Project Award">
+    <img src="{{ '/assets/img/achievements/02.jpg' | relative_url }}" alt="AI Workshop at Uttara University">
   </div>
 
   <div class="mySlides">
-    <img src="{{ '/assets/img/achievements/03.jpg' | relative_url }}" alt="3rd Work Anniversary">
+    <img src="{{ '/assets/img/achievements/03.jpg' | relative_url }}" alt="AIT Agile Transformation Workshop">
   </div>
 
   <div class="mySlides">
-    <img src="{{ '/assets/img/achievements/04.jpg' | relative_url }}" alt="ICMTBI 2021 Certificate">
+    <img src="{{ '/assets/img/achievements/04.jpg' | relative_url }}" alt="3rd Work Anniversary">
   </div>
 
   <div class="mySlides">
-    <img src="{{ '/assets/img/achievements/05.jpg' | relative_url }}" alt="BDML Workshop">
+    <img src="{{ '/assets/img/achievements/05.jpg' | relative_url }}" alt="ICMTBI 2021 Certificate">
+  </div>
+
+  <div class="mySlides">
+    <img src="{{ '/assets/img/achievements/06.jpg' | relative_url }}" alt="BDML Workshop">
   </div>
 
   <a class="slideshow-prev" onclick="plusSlides(-1)">&#10094;</a>
