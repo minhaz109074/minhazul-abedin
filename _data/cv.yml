@@ -1,14 +1,13 @@
 cv:
   name: Minhazul Abedin
-  label: Software Engineer II & AI Researcher
+  label: Software Engineer II & AI/ML Researcher
   email: minhazul.abedin.se@gmail.com
   location: Dhaka, Bangladesh
   image: ""
   summary: >
     Software Engineer II with 3.5+ years of experience designing and maintaining enterprise-grade backend systems.
-    Specializes in .NET technologies (C#, ASP.NET Core, microservices) and AI-driven automation workflows.
-    Holds a B.Sc. in Computer Science and Telecommunication Engineering from Noakhali Science and Technology University
-    (CGPA 3.58/4.0, Top 11% of cohort). Passionate about machine learning research, data mining, and production AI integration.
+    Holds a B.Sc. in Computer Science and Telecommunication Engineering degree from Noakhali Science and Technology University
+    (CGPA 3.58/4.0, Top 11% of cohort). Passionate about intersection of AI and Software engineering research, data mining, deep learning, computer vision and production AI integration.
 
   social_networks:
     - network: GitHub
